@@ -7,8 +7,8 @@
  */
 
 /* Specialized Child Skill Row Styling */
-.swade-skill-specializations .swade-official .skills li.swade-skill-specializations-child,
-.swade-skill-specializations li.swade-skill-specializations-child {
+.swade-official .skills li.swade-skill-specializations-child,
+li.swade-skill-specializations-child {
     display: flex !important;
     align-items: center !important;
     height: auto !important;
@@ -17,14 +17,14 @@
     margin-left: 12px !important;
     margin-top: 2px !important;
     margin-bottom: 2px !important;
-    border-left: 2px dashed #7a7971 !important;
+    border-left: 2px solid #7a7971 !important;
     border-bottom: none !important;
     background-color: rgba(0, 0, 0, 0.02) !important;
     overflow: visible !important;
     box-sizing: border-box !important;
 }
 
-.swade-skill-specializations li.swade-skill-specializations-child:hover {
+.swade-official .skills li.swade-skill-specializations-child:hover {
     background-color: rgba(255, 255, 255, 0.08) !important;
 }
 
