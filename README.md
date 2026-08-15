@@ -19,7 +19,7 @@ Search for **"SWADE Skill Specializations"** in the module browser and install d
 ### Method 2: Manual Installation
 Copy the module folder to `{Foundry Data}/modules/` or install via manifest URL:
 ```
-https://github.com/yourusername/swade-skill-specializations/releases/latest/download/module.json
+https://github.com/bullyxbully/swade-skill-specializations/releases/latest/download/module.json
 ```
 
 ## Usage
