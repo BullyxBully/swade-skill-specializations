@@ -1,0 +1,102 @@
+/**
+ * SWADE Skill Specializations - Stylesheet
+ * Module ID: swade-skill-specializations
+ * 
+ * All class names prefixed with module ID to prevent conflicts with other modules.
+ * Heavy use of !important is necessary due to SWADE system's high specificity selectors.
+ */
+
+/* Specialized Child Skill Row Styling */
+.swade-skill-specializations .swade-official .skills li.swade-skill-specializations-child,
+.swade-skill-specializations li.swade-skill-specializations-child {
+    display: flex !important;
+    align-items: center !important;
+    height: auto !important;
+    min-height: 36px !important;
+    padding-left: 28px !important;
+    margin-left: 12px !important;
+    margin-top: 2px !important;
+    margin-bottom: 2px !important;
+    border-left: 2px dashed #7a7971 !important;
+    border-bottom: none !important;
+    background-color: rgba(0, 0, 0, 0.02) !important;
+    overflow: visible !important;
+    box-sizing: border-box !important;
+}
+
+.swade-skill-specializations li.swade-skill-specializations-child:hover {
+    background-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+/* Ensure child details container takes full width */
+.swade-skill-specializations-child details {
+    width: 100% !important;
+    display: block !important;
+    overflow: visible !important;
+}
+
+.swade-skill-specializations-child summary.card-header,
+.swade-skill-specializations-child .card-header {
+    display: flex !important;
+    align-items: center !important;
+    width: 100% !important;
+    min-height: 32px !important;
+    height: auto !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+/* 1. Skill Image Icon - 24x24px */
+.swade-skill-specializations-child img.skill-icon,
+.swade-skill-specializations-child img.item-image,
+.swade-skill-specializations-child img.item-img {
+    width: 24px !important;
+    height: 24px !important;
+    max-width: 24px !important;
+    max-height: 24px !important;
+    min-width: 24px !important;
+    min-height: 24px !important;
+    flex: 0 0 24px !important;
+    object-fit: cover;
+    margin-right: 6px !important;
+}
+
+/* 2. Die Icon - 21x24px */
+.swade-skill-specializations-child img.skill-die-icon,
+.swade-skill-specializations-child .skill-die img {
+    width: 21px !important;
+    height: 24px !important;
+    max-width: 21px !important;
+    max-height: 24px !important;
+    min-width: 21px !important;
+    min-height: 24px !important;
+    flex: 0 0 21px !important;
+    object-fit: contain;
+}
+
+/* 3. Hide details text description area */
+.swade-skill-specializations-child details .card-content,
+.swade-skill-specializations-child .description,
+.swade-skill-specializations-child .swade-core {
+    display: none !important;
+}
+
+/* Settings Form inside Skill Item Sheet */
+.swade-skill-specializations-settings {
+    margin-top: 10px;
+    padding: 10px;
+    border: 1px dashed #7a7971;
+    border-radius: 5px;
+    background: rgba(0, 0, 0, 0.05);
+}
+
+.swade-skill-specializations-settings .form-header {
+    margin-top: 0;
+}
+
+.swade-skill-specializations-settings .form-group {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 6px;
+}

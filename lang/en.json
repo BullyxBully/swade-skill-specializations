@@ -1,0 +1,13 @@
+{
+  "SWADESS.SETTINGS.HEADER": "Specialization Settings",
+  "SWADESS.SETTINGS.IS_PARENT": "Is Parent Skill?",
+  "SWADESS.SETTINGS.IS_PARENT_HINT": "Check this box to mark this skill as a parent skill that can have specializations",
+  "SWADESS.SETTINGS.IS_SPECIALIZED": "Is Specialized Skill?",
+  "SWADESS.SETTINGS.IS_SPECIALIZED_HINT": "Check this box to mark this skill as a specialization of a parent skill",
+  "SWADESS.SETTINGS.BELONGS_TO_PARENT": "Belongs to Parent Skill:",
+  "SWADESS.SETTINGS.BELONGS_TO_PARENT_HINT": "Select which parent skill this specialization belongs to",
+  "SWADESS.SETTINGS.SELECT_PARENT": "-- Select Parent Skill --",
+  "SWADESS.INFO.SPECIALIZATION_NESTING": "Specialization Nesting",
+  "SWADESS.INFO.SPECIALIZATION_ACTIVE": "Skill specialization is active",
+  "SWADESS.TITLE": "SWADE Skill Specializations"
+}
