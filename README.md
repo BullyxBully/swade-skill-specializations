@@ -30,7 +30,7 @@ https://raw.githubusercontent.com/BullyxBully/swade-skill-specializations/main/m
 
 1. **Mark Parent Skills**
    - Open a skill (e.g., "Fighting")
-   - Scroll to "Specialization Settings"
+   - Go to Tweaks
    - Check "Is Parent Skill?"
    - Save the skill
 
@@ -38,7 +38,7 @@ https://raw.githubusercontent.com/BullyxBully/swade-skill-specializations/main/m
    - Create new skills for each specialization (e.g., "Short Blades", "Long Blades", "Polearms")
    - Open each specialized skill
    - Check "Is Specialized Skill?"
-   - A dropdown appears - select the parent skill from the list
+   - A dropdown appears (when the skill is in a character sheet) - select the parent skill from the list
    - Save the skill
 
 3. **Alternative: Drag & Drop (When in Actor Sheet)**
